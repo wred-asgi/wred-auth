@@ -1,6 +1,6 @@
 # wred-auth
 
-Bearer authorization and an opt-in account service for Wred 0.13–0.15. Python 3.11+.
+Bearer authorization and an opt-in account service for Wred 0.13–0.16. Python 3.11+.
 This package owns no UI, email service, or application account data beyond its
 explicit identity tables. Version 0.1.0 APIs are not yet stable.
 
@@ -294,7 +294,7 @@ Auth decorators preserve injected keyword arguments and OpenAPI metadata.
 Close `auth` during application shutdown with `await auth.aclose()`; it also closes
 the supplied limiter. Authentication, authorization, validation, and quota failures
 retain their HTTP statuses; the response adapter does not validate non-success payloads. All three extensions
-support Wred 0.13–0.15 together with their current dependency constraints.
+support Wred 0.13–0.16 together with their current dependency constraints.
 
 ## Tests
 
